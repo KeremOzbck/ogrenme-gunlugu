@@ -5,4 +5,5 @@ Bu depoda yeni öğrendiğim konuları kısa ve örnekli notlar halinde topluyor
 ## Notlar
 
 | Tarih | Konu | Not dosyası |
+|---|---|---|
 | 20.12.2026 | C++ struct yapısı | [cpp/struct.md](cpp/struct.md) |
